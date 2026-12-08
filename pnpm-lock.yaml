@@ -67,8 +67,8 @@ importers:
         specifier: ^10.5.10
         version: 10.6.4(@types/react@19.3.3)(react@19.3.1)(storybook@10.6.9(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))
       '@storybook/addon-onboarding':
-        specifier: ^10.6.8
-        version: 10.6.8(storybook@10.6.9(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))
+        specifier: ^10.6.9
+        version: 10.6.9(storybook@10.6.9(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))
       '@storybook/react-vite':
         specifier: ^10.5.10
         version: 10.6.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rollup@4.41.1)(storybook@10.6.9(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
@@ -1329,10 +1329,10 @@ packages:
       react:
         optional: true
 
-  '@storybook/addon-onboarding@10.6.8':
-    resolution: {integrity: sha512-lol6vUa+BuMpUYKSu8WxgblWe5yVq0VfKWqnQBbmKc9RKWd4a4SZ645mjCJgE0RdK2nww3y3ZKJzrYNKnjOB1Q==}
+  '@storybook/addon-onboarding@10.6.9':
+    resolution: {integrity: sha512-igHLiJFgL4gsbbnKZRK/VyqbQQx1R94SNRvlY+Io5y65CJDqAzPfz75XYc8id6gYO+AM+hOPnUCfNfsiJD3kEw==}
     peerDependencies:
-      storybook: ^10.6.8
+      storybook: ^10.6.9
 
   '@storybook/builder-vite@10.6.4':
     resolution: {integrity: sha512-trRRLMLlVesA6ELghA1pRQK2xdCtXSW8KKx7thyCUjWuhsRmnuLnctKEaPO7BCQj57Ct7E+dCWsU7KyHriNlPQ==}
@@ -5096,7 +5096,7 @@ snapshots:
       '@types/react': 19.3.3
       react: 19.3.1
 
-  '@storybook/addon-onboarding@10.6.8(storybook@10.6.9(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))':
+  '@storybook/addon-onboarding@10.6.9(storybook@10.6.9(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))':
     dependencies:
       storybook: 10.6.9(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1)
 
